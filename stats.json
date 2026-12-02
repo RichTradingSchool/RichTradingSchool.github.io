@@ -1,6 +1,29 @@
 ﻿{
-    "updated":  "2026-12-02 15:58",
+    "updated":  "2026-12-03 00:58",
     "days":  {
+                 "2026-12-03":  {
+                                    "visitors":  1,
+                                    "newVisitors":  1,
+                                    "views":  1,
+                                    "sessions":  1,
+                                    "clicks":  {
+
+                                               },
+                                    "src":  {
+                                                "direct":  1
+                                            },
+                                    "hours":  {
+                                                  "00":  {
+                                                             "clicks":  0,
+                                                             "views":  1
+                                                         }
+                                              },
+                                    "dwellAvg":  5,
+                                    "dwellMedian":  5,
+                                    "dwellSamples":  1,
+                                    "scrollAvg":  0,
+                                    "backTotal":  0
+                                },
                  "2026-12-02":  {
                                     "visitors":  3,
                                     "newVisitors":  3,
