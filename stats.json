@@ -1,18 +1,18 @@
 ﻿{
-    "updated":  "2026-12-02 15:28",
+    "updated":  "2026-12-02 15:58",
     "days":  {
                  "2026-12-02":  {
-                                    "visitors":  2,
-                                    "newVisitors":  2,
-                                    "views":  2,
-                                    "sessions":  2,
+                                    "visitors":  3,
+                                    "newVisitors":  3,
+                                    "views":  3,
+                                    "sessions":  3,
                                     "clicks":  {
                                                    "kakao":  1,
-                                                   "dash":  1
+                                                   "dash":  2
                                                },
                                     "src":  {
-                                                "other":  1,
-                                                "direct":  1
+                                                "direct":  2,
+                                                "other":  1
                                             },
                                     "hours":  {
                                                   "11":  {
@@ -20,15 +20,15 @@
                                                              "views":  1
                                                          },
                                                   "15":  {
-                                                             "clicks":  2,
-                                                             "views":  1
+                                                             "clicks":  3,
+                                                             "views":  2
                                                          }
                                               },
-                                    "dwellAvg":  280.5,
-                                    "dwellMedian":  280.5,
-                                    "dwellSamples":  2,
+                                    "dwellAvg":  192.3,
+                                    "dwellMedian":  16,
+                                    "dwellSamples":  3,
                                     "scrollAvg":  100,
-                                    "backTotal":  2
+                                    "backTotal":  3
                                 },
                  "2026-12-01":  {
                                     "visitors":  1,
