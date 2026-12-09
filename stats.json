@@ -1,28 +1,28 @@
 ﻿{
-    "updated":  "2026-12-09 22:14",
+    "updated":  "2026-12-09 22:44",
     "days":  {
                  "2026-12-09":  {
-                                    "visitors":  1,
-                                    "newVisitors":  1,
-                                    "views":  1,
-                                    "sessions":  1,
+                                    "visitors":  2,
+                                    "newVisitors":  2,
+                                    "views":  2,
+                                    "sessions":  2,
                                     "clicks":  {
 
                                                },
                                     "src":  {
-                                                "direct":  1
+                                                "direct":  2
                                             },
                                     "hours":  {
                                                   "22":  {
                                                              "clicks":  0,
-                                                             "views":  1
+                                                             "views":  2
                                                          }
                                               },
-                                    "dwellAvg":  0,
-                                    "dwellMedian":  0,
-                                    "dwellSamples":  0,
-                                    "scrollAvg":  0,
-                                    "backTotal":  0
+                                    "dwellAvg":  15,
+                                    "dwellMedian":  15,
+                                    "dwellSamples":  1,
+                                    "scrollAvg":  100,
+                                    "backTotal":  1
                                 },
                  "2026-12-08":  {
                                     "visitors":  3,
